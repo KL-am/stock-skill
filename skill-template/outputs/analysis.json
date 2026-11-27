@@ -1,0 +1,14 @@
+{
+  "total_buy_value": 2927.0,
+  "total_sell_value": 159.0,
+  "holdings": {
+    "ETF-A": 19.0,
+    "ETF-B": 10.0,
+    "STOCK-X": 3.0
+  },
+  "top_concentration": "ETF-A",
+  "assumptions": [
+    "transaction value = shares * price",
+    "no ending market price; unrealized P/L omitted"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "savings": 100000,
+  "monthly_expenses": 15000,
+  "reserve": 45000,
+  "available_after_reserve": 55000,
+  "risk_level": "balanced",
+  "investable_amount": 27500,
+  "method": "reserve three months of necessary expenses; allocate using recent volatility-adjusted reference weights",
+  "allocations": [
+    {"ticker": "TSLA", "weight_pct": 31.6, "amount_twd": 8693, "reason": "lower recent volatility among the five, but cyclical auto exposure"},
+    {"ticker": "NVDA", "weight_pct": 15.4, "amount_twd": 4228, "reason": "AI growth exposure with high recent volatility"},
+    {"ticker": "TSM", "weight_pct": 28.6, "amount_twd": 7855, "reason": "foundry exposure with moderate volatility"},
+    {"ticker": "AMD", "weight_pct": 14.4, "amount_twd": 3965, "reason": "chip growth exposure with high volatility"},
+    {"ticker": "INTC", "weight_pct": 10.0, "amount_twd": 2759, "reason": "higher transformation and competitive risk"}
+  ],
+  "warning": "Reference allocation only; not a buy or sell recommendation."
+}

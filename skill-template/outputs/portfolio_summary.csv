@@ -1,0 +1,4 @@
+ticker,buy_cost,sell_revenue,net_shares,transaction_share
+ETF-A,1914,0,19,0.6206
+ETF-B,655,159,10,0.2789
+STOCK-X,358,0,3,0.1005

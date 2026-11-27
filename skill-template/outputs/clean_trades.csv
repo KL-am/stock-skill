@@ -1,0 +1,9 @@
+trade_id,date,ticker,action,shares,price,sector,source
+T001,2026-09-01,ETF-A,BUY,10,100,market,simulated
+T002,2026-09-08,ETF-B,BUY,8,50,dividend,simulated
+T003,2026-09-15,STOCK-X,BUY,2,120,technology,simulated
+T004,2026-10-01,ETF-A,BUY,5,102,market,simulated
+T005,2026-10-10,ETF-B,SELL,3,53,dividend,simulated
+T006,2026-10-20,STOCK-X,BUY,1,118,technology,simulated
+T007,2026-11-01,ETF-A,BUY,4,101,market,simulated
+T008,2026-11-10,ETF-B,BUY,5,51,dividend,simulated

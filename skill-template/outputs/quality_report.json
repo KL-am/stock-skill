@@ -1,0 +1,9 @@
+{
+  "row_count_before": 8,
+  "row_count_after": 8,
+  "invalid_rows": [],
+  "warnings": [
+    "source=simulated: data is synthetic"
+  ],
+  "clean_file": "outputs/clean_trades.csv"
+}

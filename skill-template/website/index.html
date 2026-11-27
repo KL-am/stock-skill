@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockFlow｜大學生股票資料分析 Skill</title>
+  <meta name="description" content="大學生股票投資資料分析與風險報告 Skill 展示網站">
+  <link rel="stylesheet" href="styles.css?v=20261125-7">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="回到首頁"><span class="brand-mark">S</span><span>StockFlow</span></a>
+    <nav class="nav" aria-label="主要導覽">
+      <a href="#overview">專案概覽</a>
+      <a href="#workflow">三角色流程</a>
+      <a href="#results">分析結果</a>
+      <a href="#market-analysis">近一月股價</a>
+      <a href="#calculator">投資試算</a>
+      <a href="#tests">啟動測試</a>
+    </nav>
+    <a class="nav-cta" href="#start">開始查看 <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero shell" id="overview">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> AI Skill Showcase · 可重現流程</div>
+        <h1>讓投資資料<br><em>變得看得懂。</em></h1>
+        <p class="hero-lead">用三個專責角色，將股票交易資料從清理、分析到報告一次完成。每個數字都有來源，每一步都能驗證。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#workflow">查看完整流程 <span>↓</span></a>
+          <a class="button ghost" href="#tests">看測試證據</a>
+        </div>
+        <div class="hero-note"><span class="check">✓</span> 市場摘要來自公開資料；配置結果僅供分析展示，不構成投資建議</div>
+      </div>
+    </section>
+
+    <section class="section shell" id="workflow">
+      <div class="section-heading"><div><div class="eyebrow">01 / WORKFLOW</div><h2>一條清楚的資料接力線</h2></div><p>每個角色只負責一類工作，透過固定格式交接，讓結果能被重算、被檢查。</p></div>
+      <div class="flow-line">
+        <article class="role-card role-a"><div class="role-top"><span class="role-number">A</span><span class="role-tag">INPUT</span></div><h3>資料整理與品質檢查員</h3><p>確認欄位、日期、數值與重複資料，先讓資料可靠再開始分析。</p><div class="role-tasks"><span>工作內容</span><ul><li>檢查必要欄位是否存在</li><li>統一日期與數值格式</li><li>找出缺漏、重複與錯誤資料</li></ul></div><div class="role-output"><span>輸出</span><b>clean_trades.csv</b><b>quality_report.json</b></div></article>
+        <div class="flow-arrow">→</div>
+        <article class="role-card role-b"><div class="role-top"><span class="role-number">B</span><span class="role-tag">ANALYZE</span></div><h3>投資組合分析員</h3><p>計算買入成本、賣出收入、持倉股數與交易集中度。</p><div class="role-tasks"><span>工作內容</span><ul><li>依股票代號彙總交易資料</li><li>計算成本、收入與淨持倉</li><li>找出交易集中度最高標的</li></ul></div><div class="role-output"><span>輸出</span><b>portfolio_summary.csv</b><b>analysis.json</b></div></article>
+        <div class="flow-arrow">→</div>
+        <article class="role-card role-c"><div class="role-top"><span class="role-number">C</span><span class="role-tag">REPORT</span></div><h3>報告與視覺化自動化員</h3><p>把分析結果整理成可追溯報告，並指定圖表的欄位與來源。</p><div class="role-tasks"><span>工作內容</span><ul><li>整理分析結果與重點摘要</li><li>規劃交易金額與持倉圖表</li><li>寫出來源、假設與限制</li></ul></div><div class="role-output"><span>輸出</span><b>final_report.md</b><b>charts_spec.json</b></div></article>
+      </div>
+      <div class="quality-gate"><div class="gate-icon">✓</div><div><strong>品質閘門</strong><p>必要欄位、日期格式、交易編號、金額加總與資料來源全部通過才會產出最終結論。</p></div><span class="pass-badge">PASS</span></div>
+    </section>
+
+    <section class="section tinted" id="results">
+      <div class="shell">
+        <div class="section-heading"><div><div class="eyebrow">02 / RESULTS</div><h2>一眼看懂股票分析結果</h2></div><p>以下摘要使用 TSLA、NVDA、TSM、AMD、INTC 的近一月公開收盤資料與參考配置試算。</p></div>
+        <div class="results-grid">
+          <div class="result-card big-number"><span class="result-label">跌幅最小</span><strong>TSLA <small>−1.77%</small></strong><p>五檔股票近一月比較</p></div>
+          <div class="result-card big-number"><span class="result-label">波動度最高</span><strong>INTC <small>141.02%</small></strong><p>年化歷史波動度</p></div>
+          <div class="result-card big-number"><span class="result-label">參考可投入金額</span><strong>27,500 <small>TWD</small></strong><p>存款 100,000、每月支出 15,000、平衡風險</p></div>
+          <div class="result-card data-table-card"><div class="result-label">五檔股票摘要與參考配置</div><table><thead><tr><th>代號</th><th>近一月漲跌</th><th>年化波動度</th><th>參考投入</th></tr></thead><tbody><tr><td><span class="ticker-dot blue"></span>TSLA</td><td class="negative">−1.77%</td><td>72.30%</td><td>8,693 TWD</td></tr><tr><td><span class="ticker-dot orange"></span>NVDA</td><td class="negative">−28.06%</td><td>134.49%</td><td>4,228 TWD</td></tr><tr><td><span class="ticker-dot purple"></span>TSM</td><td class="negative">−17.71%</td><td>87.63%</td><td>7,855 TWD</td></tr><tr><td><span class="ticker-dot teal"></span>AMD</td><td class="negative">−22.21%</td><td>132.85%</td><td>3,965 TWD</td></tr><tr><td><span class="ticker-dot gray"></span>INTC</td><td class="negative">−39.43%</td><td>141.02%</td><td>2,759 TWD</td></tr></tbody></table></div>
+        </div>
+        <div class="data-note"><span>ⓘ</span><p>資料來源為 Yahoo Finance Chart API 的公開歷史收盤價；參考配置先保留三個月必要支出，再依近期波動度與公司特性分配，不是買賣建議。</p></div>
+      </div>
+    </section>
+
+    <section class="section market-section" id="market-analysis">
+      <div class="shell">
+        <div class="section-heading"><div><div class="eyebrow">03 / MARKET SNAPSHOT</div><h2>五檔股票近一個月比較</h2></div><p>統一使用 2026-10-26 至 2026-11-25 的 22 個交易日收盤價，幣別為美元。</p></div>
+        <div class="market-meta"><span>資料來源：Yahoo Finance Chart API</span><span id="market-updated">更新時間載入中…</span><span>指標：漲跌幅 · 區間高低 · 年化波動度</span><button class="refresh-market" id="refresh-market">↻ 重新載入</button></div>
+        <div class="market-table-wrap"><table class="market-table"><thead><tr><th>代號</th><th>公司</th><th>期初收盤</th><th>期末收盤</th><th>近一月漲跌</th><th>區間高／低</th><th>年化波動度</th></tr></thead><tbody><tr><td><b>TSLA</b></td><td>Tesla</td><td>391.62</td><td>384.68</td><td class="negative">−1.77%</td><td>407.46 / 343.69</td><td>72.30%</td></tr><tr><td><b>NVDA</b></td><td>NVIDIA</td><td>216.00</td><td>155.38</td><td class="negative">−28.06%</td><td>217.94 / 125.53</td><td>134.49%</td></tr><tr><td><b>TSM</b></td><td>Taiwan Semiconductor ADR</td><td>424.37</td><td>349.20</td><td class="negative">−17.71%</td><td>439.51 / 318.71</td><td>87.63%</td></tr><tr><td><b>AMD</b></td><td>Advanced Micro Devices</td><td>531.28</td><td>413.27</td><td class="negative">−22.21%</td><td>585.30 / 404.40</td><td>132.85%</td></tr><tr><td><b>INTC</b></td><td>Intel</td><td>90.47</td><td>54.80</td><td class="negative">−39.43%</td><td>95.53 / 51.28</td><td>141.02%</td></tr></tbody></table></div>
+        <div class="daily-charts-panel"><div class="mini-chart-head"><strong>各公司近一月每日股價</strong><span>縱軸：收盤價（USD）／橫軸：日期（日）</span></div><div id="stock-charts" class="stock-chart-grid" role="list" aria-label="五檔股票每日股價折線圖"></div></div>
+        <div class="market-charts"><div class="mini-chart volatility-panel"><div class="mini-chart-head"><strong>年化波動度</strong><span>數值越高，價格波動越大</span></div><div id="volatility-chart" class="chart-bars"></div></div></div>
+        <div class="market-insight"><div class="insight-icon">↘</div><div><strong>資料觀察</strong><p>本期間五檔皆為負報酬；INTC 的區間跌幅最大，TSLA 的跌幅最小。年化波動度是歷史波動指標，不代表未來報酬或風險。</p></div></div>
+        <div class="data-note"><span>ⓘ</span><p>資料為公開歷史收盤價；網站只做資料分析，不構成投資建議。完整摘要另存於 <code>website/market_summary.json</code>。</p></div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="shell">
+        <div class="section-heading"><div><div class="eyebrow">04 / INVESTMENT CALCULATOR</div><h2>先留生活安全墊，再算能投多少</h2></div><p>輸入你的存款與每月必要支出，取得一個適合用來討論的投資預算範圍。</p></div>
+        <div class="calculator-grid">
+          <div class="calculator-form">
+            <label>目前存款（TWD）<input id="savings-input" type="number" min="0" step="1000" value="100000" placeholder="例如 100000"></label>
+            <label>每月必要支出（TWD）<input id="expenses-input" type="number" min="0" step="1000" value="15000" placeholder="例如 15000"></label>
+            <label>風險程度<select id="risk-input"><option value="0.3">保守：可投入資金的 30%</option><option value="0.5" selected>平衡：可投入資金的 50%</option><option value="0.7">積極：可投入資金的 70%</option></select></label>
+            <button class="calculate-button" id="calculate-investment">計算我的投資預算 <span>→</span></button>
+            <p class="calculator-hint">計算假設：先保留 3 個月必要支出作為緊急預備金。</p>
+          </div>
+          <div class="calculator-result" aria-live="polite"><div class="calc-result-top"><span class="result-label">試算結果</span><span class="calc-badge">RULE-BASED</span></div><div class="calc-main"><span>建議一次投入上限</span><strong id="investable-output">12,500 <small>TWD</small></strong></div><div class="calc-details"><div><span>緊急預備金</span><b id="reserve-output">45,000 TWD</b></div><div><span>扣除預備金後</span><b id="available-output">55,000 TWD</b></div><div><span>建議每月定期投入</span><b id="monthly-output">2,083 TWD</b></div></div><p id="calculator-message">這是資金配置試算，不是保證獲利或個人化買賣建議。</p><div class="allocation-block"><div class="allocation-head"><strong>五檔股票參考配置</strong><span>依近期表現與波動度</span></div><div id="allocation-list"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="tests">
+      <div class="section-heading"><div><div class="eyebrow">05 / ACTIVATION TESTS</div><h2>證明 Skill 會在對的時候工作</h2></div><p>三個測試分別確認：應啟動、改寫後仍啟動、無關問題不誤啟動。</p></div>
+      <div class="test-tabs" role="tablist" aria-label="啟動測試"><button class="test-tab active" data-test="a" role="tab" aria-selected="true">測試 A <span>應啟動</span></button><button class="test-tab" data-test="b" role="tab" aria-selected="false">測試 B <span>改寫後</span></button><button class="test-tab" data-test="c" role="tab" aria-selected="false">測試 C <span>不應啟動</span></button></div>
+      <div class="test-panel" id="test-panel"><div class="prompt-box"><div class="box-label">輸入任務</div><textarea id="test-input" aria-label="輸入要測試的任務">請清理 data/sample_trades.csv，分析每檔股票的交易金額與持倉，檢查資料品質，並產生 Markdown 報告。</textarea><div class="input-actions"><button class="run-button" id="run-test">判定 Skill <span>↗</span></button><span class="input-hint">可直接修改文字後再執行</span></div></div><div class="test-result"><div class="result-status"><span class="status-pill"><i></i> <b id="test-status">SHOULD_START</b></span><span id="test-evidence">命中：資料清理＋投資組合分析＋自動化報告</span></div><div class="evidence-list" id="test-evidence-list"><span>✓ 讀入 SKILL.md</span><span>✓ A → B → C 交接</span><span>✓ quality gate = PASS</span></div></div></div>
+    </section>
+
+    <section class="start-section" id="start"><div class="shell start-inner"><div><div class="eyebrow light">REPRODUCIBLE BY DESIGN</div><h2>從一份 CSV，走到一份可核對的報告。</h2><p>下載或開啟專案資料夾，依 README 的步驟即可重現這個流程。</p></div><div class="start-links"><a href="../README.md">閱讀 README <span>↗</span></a><a href="../SKILL.md">查看 SKILL.md <span>↗</span></a></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><span>StockFlow · AI Skill Showcase</span><span>模擬資料 · 2026</span></div></footer>
+  <script src="market_data.js?v=20261125-7"></script>
+  <script src="app.js?v=20261125-7"></script>
+</body>
+</html>

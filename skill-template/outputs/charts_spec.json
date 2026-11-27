@@ -1,0 +1,41 @@
+{
+  "charts": [
+    {
+      "title": "各標的交易金額占比",
+      "x": "ticker",
+      "y": "transaction_share",
+      "source": "portfolio_summary.csv"
+    },
+    {
+      "title": "各標的淨持倉股數",
+      "x": "ticker",
+      "y": "net_shares",
+      "source": "portfolio_summary.csv"
+    },
+    {
+      "title": "各公司近一月每日收盤股價",
+      "x": "date",
+      "y": "close",
+      "source": "website/market_summary.json",
+      "chart_type": "line",
+      "group_by": "ticker",
+      "unit": "USD"
+    },
+    {
+      "title": "年化波動度",
+      "x": "ticker",
+      "y": "annualized_vol_pct",
+      "unit": "%",
+      "chart_type": "bar",
+      "source": "website/market_summary.json"
+    },
+    {
+      "title": "參考配置金額",
+      "x": "ticker",
+      "y": "amount_twd",
+      "unit": "TWD",
+      "chart_type": "bar",
+      "source": "outputs/allocation_plan.json"
+    }
+  ]
+}
